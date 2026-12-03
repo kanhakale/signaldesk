@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+.vercel/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+data/*.json
+data/*.tmp
+work/

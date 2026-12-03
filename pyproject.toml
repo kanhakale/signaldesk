@@ -1,0 +1,13 @@
+[project]
+name = "signaldesk"
+version = "0.2.0"
+description = "Audience-aware email drafting and human review workbench"
+requires-python = ">=3.12,<3.15"
+dependencies = [
+    "fastapi>=0.115,<1",
+    "google-auth>=2.35,<3",
+    "psycopg[binary]>=3.2,<4",
+]
+
+[tool.vercel]
+entrypoint = "vercel_app:app"

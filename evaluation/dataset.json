@@ -1,0 +1,384 @@
+[
+  {
+    "id": "S01",
+    "title": "Acme Systems launches governed AI workflow platform for enterprise teams",
+    "excerpt": "Acme Systems launched its enterprise AI workflow platform with access controls and audit trails.",
+    "label": true,
+    "ageDays": 8,
+    "tags": [
+      "relevant",
+      "product"
+    ]
+  },
+  {
+    "id": "S02",
+    "title": "Acme Systems announces production AI rollout with audit controls",
+    "excerpt": "Acme Systems announced a production rollout of its AI workflows, including access controls and audit trails.",
+    "label": true,
+    "ageDays": 13,
+    "tags": [
+      "relevant",
+      "product"
+    ]
+  },
+  {
+    "id": "S03",
+    "title": "Acme Systems partners with Northstar to govern enterprise AI agents",
+    "excerpt": "Acme Systems partnered with Northstar to deploy governed AI agents across enterprise workflows.",
+    "label": true,
+    "ageDays": 21,
+    "tags": [
+      "relevant",
+      "partnership"
+    ]
+  },
+  {
+    "id": "S04",
+    "title": "Acme Systems expands AI operations team as production adoption grows",
+    "excerpt": "Acme Systems is expanding its AI operations team to support production adoption and auditability.",
+    "label": true,
+    "ageDays": 28,
+    "tags": [
+      "relevant",
+      "hiring"
+    ]
+  },
+  {
+    "id": "S05",
+    "title": "Acme Systems unveils enterprise agent controls for production deployments",
+    "excerpt": "Acme Systems unveiled control and audit features for enterprise production deployments of AI agents.",
+    "label": true,
+    "ageDays": 35,
+    "tags": [
+      "relevant",
+      "product"
+    ]
+  },
+  {
+    "id": "S06",
+    "title": "Acme Systems opens AI governance center in Seattle",
+    "excerpt": "Acme Systems opened an AI governance center focused on secure production workflows and access controls.",
+    "label": true,
+    "ageDays": 42,
+    "tags": [
+      "relevant",
+      "expansion"
+    ]
+  },
+  {
+    "id": "S07",
+    "title": "Acme Systems rolls out audit trails for enterprise AI workflows",
+    "excerpt": "Acme Systems rolled out audit trails and access controls for enterprise AI workflows in production.",
+    "label": true,
+    "ageDays": 56,
+    "tags": [
+      "relevant",
+      "product"
+    ]
+  },
+  {
+    "id": "S08",
+    "title": "Acme Systems raises funding to scale AI production and governance tools",
+    "excerpt": "Acme Systems raised funding to scale enterprise AI production tools with governance and audit features.",
+    "label": true,
+    "ageDays": 65,
+    "tags": [
+      "relevant",
+      "funding"
+    ]
+  },
+  {
+    "id": "S09",
+    "title": "Acme Systems acquires TraceWorks to strengthen AI audit controls",
+    "excerpt": "Acme Systems acquired TraceWorks to expand audit trails and access controls across production AI workflows.",
+    "label": true,
+    "ageDays": 74,
+    "tags": [
+      "relevant",
+      "acquisition"
+    ]
+  },
+  {
+    "id": "S10",
+    "title": "Acme Systems introduces access policies for production AI agents",
+    "excerpt": "Acme Systems introduced access policies for enterprise AI agents moving from pilot to production.",
+    "label": true,
+    "ageDays": 90,
+    "tags": [
+      "relevant",
+      "product"
+    ]
+  },
+  {
+    "id": "S11",
+    "title": "Acme Systems appoints new head of enterprise AI operations",
+    "excerpt": "Acme Systems appointed a new leader for enterprise AI operations, including deployment governance.",
+    "label": true,
+    "ageDays": 104,
+    "tags": [
+      "relevant",
+      "leadership"
+    ]
+  },
+  {
+    "id": "S12",
+    "title": "Acme Systems creates an AI safety and audit program for customers",
+    "excerpt": "Acme Systems created a customer program for AI safety, auditability and controlled deployments.",
+    "label": true,
+    "ageDays": 120,
+    "tags": [
+      "relevant",
+      "initiative"
+    ]
+  },
+  {
+    "id": "S13",
+    "title": "Acme Systems launches new consumer music subscription",
+    "excerpt": "Acme Systems launched a consumer music subscription with playlists and offline listening.",
+    "label": false,
+    "ageDays": 9,
+    "tags": [
+      "irrelevant",
+      "no-problem-match"
+    ]
+  },
+  {
+    "id": "S14",
+    "title": "Rival launches an AI platform to challenge Acme Systems",
+    "excerpt": "A rival launched a competing AI platform to challenge Acme Systems in the market.",
+    "label": false,
+    "ageDays": 11,
+    "tags": [
+      "competitor"
+    ]
+  },
+  {
+    "id": "S15",
+    "title": "Acme Systems shares rise after quarterly earnings beat",
+    "excerpt": "Acme Systems shares rose after earnings; investors cited market performance.",
+    "label": false,
+    "ageDays": 5,
+    "tags": [
+      "financial-market"
+    ]
+  },
+  {
+    "id": "S16",
+    "title": "Acme Systems faces data breach investigation",
+    "excerpt": "Acme Systems faces a data breach investigation after customer records were exposed.",
+    "label": false,
+    "ageDays": 6,
+    "tags": [
+      "sensitive"
+    ]
+  },
+  {
+    "id": "S17",
+    "title": "Acme Systems may acquire an AI governance startup, sources say",
+    "excerpt": "Acme Systems may acquire an AI governance startup, according to unconfirmed reports.",
+    "label": false,
+    "ageDays": 8,
+    "tags": [
+      "speculative"
+    ]
+  },
+  {
+    "id": "S18",
+    "title": "Acme Systems launches AI operations suite",
+    "excerpt": "Acme Systems launched a new AI operations suite.",
+    "label": false,
+    "ageDays": 12,
+    "tags": [
+      "thin-evidence"
+    ],
+    "fetchStatus": "short_text"
+  },
+  {
+    "id": "S19",
+    "title": "Acme Systems launches production audit service",
+    "excerpt": "Acme Systems launched a new production audit service with access controls.",
+    "label": false,
+    "ageDays": 400,
+    "tags": [
+      "stale"
+    ]
+  },
+  {
+    "id": "S20",
+    "title": "Acme Systems launches future-dated AI audit product",
+    "excerpt": "Acme Systems launched an AI audit product for production workflows.",
+    "label": false,
+    "ageDays": -4,
+    "dateState": "future_date",
+    "tags": [
+      "bad-date"
+    ]
+  },
+  {
+    "id": "S21",
+    "title": "Acme Systems announces AI workflow launch",
+    "excerpt": "Acme Systems announced a new AI workflow launch with access controls.",
+    "label": false,
+    "ageDays": 20,
+    "tags": [
+      "conflicting-sources"
+    ],
+    "sourceConflict": true
+  },
+  {
+    "id": "S22",
+    "title": "Globex launches governed AI workflows",
+    "excerpt": "Globex launched governed AI workflows with access controls.",
+    "label": false,
+    "ageDays": 7,
+    "tags": [
+      "wrong-company"
+    ]
+  },
+  {
+    "id": "S23",
+    "title": "Acme Systems publishes quarterly facilities report",
+    "excerpt": "Acme Systems published a quarterly facilities report covering its office footprint and energy use.",
+    "label": false,
+    "ageDays": 22,
+    "tags": [
+      "no-operating-trigger"
+    ]
+  },
+  {
+    "id": "S24",
+    "title": "Acme Systems launches audit features amid layoffs",
+    "excerpt": "Acme Systems launched audit features while announcing layoffs across the organization.",
+    "label": false,
+    "ageDays": 10,
+    "tags": [
+      "sensitive"
+    ]
+  },
+  {
+    "tags": [
+      "location-no-offer-fit"
+    ],
+    "id": "S25",
+    "label": false,
+    "title": "Acme Systems expands Seattle data center operations",
+    "excerpt": "Acme Systems expanded its Seattle data center footprint for enterprise reliability.",
+    "ageDays": 15
+  },
+  {
+    "tags": [
+      "product-news-low-relevance"
+    ],
+    "id": "S26",
+    "label": false,
+    "title": "Acme Systems announces pricing changes for AI workflows",
+    "excerpt": "Acme Systems announced a pricing update for its AI workflow product.",
+    "ageDays": 18
+  },
+  {
+    "tags": [
+      "role-mismatch"
+    ],
+    "id": "S27",
+    "label": false,
+    "title": "Acme Systems appoints chief financial officer",
+    "excerpt": "Acme Systems appointed a new finance leader to oversee corporate reporting.",
+    "ageDays": 25
+  },
+  {
+    "tags": [
+      "relevant",
+      "independent-evidence"
+    ],
+    "id": "S28",
+    "label": true,
+    "title": "Acme Systems launches governed AI workflows with independent audit trails",
+    "excerpt": "Acme Systems launched access controls and independent audit trails for production AI workflows.",
+    "ageDays": 17
+  },
+  {
+    "tags": [
+      "relevant",
+      "pilot"
+    ],
+    "id": "S29",
+    "label": true,
+    "title": "Acme Systems pilots AI workflow automation in production",
+    "excerpt": "Acme Systems began a production pilot and is evaluating access policies and auditability.",
+    "ageDays": 31
+  },
+  {
+    "tags": [
+      "conflicting",
+      "delay"
+    ],
+    "id": "S30",
+    "label": false,
+    "title": "Acme Systems delays AI platform launch after reliability concerns",
+    "excerpt": "Acme Systems delayed its AI platform launch while addressing production reliability concerns.",
+    "ageDays": 9
+  },
+  {
+    "tags": [
+      "stale-boundary"
+    ],
+    "id": "S31",
+    "label": false,
+    "title": "Acme Systems announces new AI governance tools",
+    "excerpt": "Acme Systems announced new governance tools for its enterprise AI offerings.",
+    "ageDays": 190
+  },
+  {
+    "tags": [
+      "thin-evidence"
+    ],
+    "id": "S32",
+    "label": false,
+    "title": "Acme Systems launches AI product with no article text available",
+    "fetchStatus": "unavailable",
+    "excerpt": "Acme Systems launched a product.",
+    "ageDays": 14
+  },
+  {
+    "tags": [
+      "relevant",
+      "initiative"
+    ],
+    "id": "S33",
+    "label": true,
+    "title": "Acme Systems starts enterprise agent program",
+    "excerpt": "Acme Systems started an enterprise AI agent program with access governance and measurable audit trails.",
+    "ageDays": 48
+  },
+  {
+    "tags": [
+      "speculative"
+    ],
+    "id": "S34",
+    "label": false,
+    "title": "Acme Systems to consider AI governance expansion",
+    "excerpt": "Acme Systems may consider expanding governance features, according to speculation.",
+    "ageDays": 12
+  },
+  {
+    "tags": [
+      "relevant",
+      "product"
+    ],
+    "id": "S35",
+    "label": true,
+    "title": "Acme Systems releases AI audit dashboard",
+    "excerpt": "Acme Systems released a dashboard for reviewing enterprise AI access and audit events.",
+    "ageDays": 72
+  },
+  {
+    "tags": [
+      "sensitive"
+    ],
+    "id": "S36",
+    "label": false,
+    "title": "Acme Systems announces layoffs and support restructuring",
+    "excerpt": "Acme Systems announced layoffs and a major support restructuring.",
+    "ageDays": 4
+  }
+]

@@ -1,0 +1,334 @@
+{
+  "datasetVersion": "1.1",
+  "scenarioCount": 36,
+  "positiveLabels": 16,
+  "baseline": {
+    "truePositive": 12,
+    "falsePositive": 5,
+    "falseNegative": 4,
+    "precision": 0.706,
+    "recall": 0.75
+  },
+  "enhancedDeterministicScreen": {
+    "truePositive": 12,
+    "falsePositive": 1,
+    "falseNegative": 4,
+    "precision": 0.923,
+    "recall": 0.75
+  },
+  "groundingTraceabilityCheck": {
+    "claimCount": 39,
+    "traceableSourceClaimRate": 1.0,
+    "definition": "Structural check that each source claim emitted by the local template cites a known evidence ID; it does not verify semantic truth."
+  },
+  "identityAccuracyCheck": {
+    "scenarioCount": 4,
+    "correct": 3,
+    "accuracy": 0.75,
+    "predictions": [
+      {
+        "expected": "unverified",
+        "predicted": "unverified"
+      },
+      {
+        "expected": "weak_match",
+        "predicted": "weak_match"
+      },
+      {
+        "expected": "corroborated",
+        "predicted": "probable"
+      },
+      {
+        "expected": "ambiguous",
+        "predicted": "ambiguous"
+      }
+    ],
+    "definition": "Exact state match on four hand-built identity fixtures; not a representative identity benchmark."
+  },
+  "relevanceDimensionSummary": {
+    "evidence": {
+      "positiveMean": 81.0,
+      "negativeMean": 78.8
+    },
+    "role": {
+      "positiveMean": 12.5,
+      "negativeMean": 10.0
+    },
+    "problem": {
+      "positiveMean": 47.62,
+      "negativeMean": 9.75
+    },
+    "timing": {
+      "positiveMean": 65.0,
+      "negativeMean": 82.75
+    },
+    "entity": {
+      "positiveMean": 90.0,
+      "negativeMean": 85.75
+    }
+  },
+  "humanModelRouteComparison": {
+    "status": "not_run",
+    "reason": "Requires both provider routes to be configured and a reviewer to rate identical scenario drafts for evidence grounding, personalization, offer relevance, draft quality, edits, and acceptance.",
+    "costPerAcceptableDraft": null
+  },
+  "scenarioPredictions": [
+    {
+      "id": "S01",
+      "label": true,
+      "baselineSelected": true,
+      "enhancedEligible": true,
+      "hardReject": ""
+    },
+    {
+      "id": "S02",
+      "label": true,
+      "baselineSelected": true,
+      "enhancedEligible": true,
+      "hardReject": ""
+    },
+    {
+      "id": "S03",
+      "label": true,
+      "baselineSelected": false,
+      "enhancedEligible": false,
+      "hardReject": ""
+    },
+    {
+      "id": "S04",
+      "label": true,
+      "baselineSelected": true,
+      "enhancedEligible": true,
+      "hardReject": ""
+    },
+    {
+      "id": "S05",
+      "label": true,
+      "baselineSelected": true,
+      "enhancedEligible": true,
+      "hardReject": ""
+    },
+    {
+      "id": "S06",
+      "label": true,
+      "baselineSelected": true,
+      "enhancedEligible": true,
+      "hardReject": ""
+    },
+    {
+      "id": "S07",
+      "label": true,
+      "baselineSelected": true,
+      "enhancedEligible": true,
+      "hardReject": ""
+    },
+    {
+      "id": "S08",
+      "label": true,
+      "baselineSelected": true,
+      "enhancedEligible": true,
+      "hardReject": ""
+    },
+    {
+      "id": "S09",
+      "label": true,
+      "baselineSelected": true,
+      "enhancedEligible": true,
+      "hardReject": ""
+    },
+    {
+      "id": "S10",
+      "label": true,
+      "baselineSelected": true,
+      "enhancedEligible": true,
+      "hardReject": ""
+    },
+    {
+      "id": "S11",
+      "label": true,
+      "baselineSelected": false,
+      "enhancedEligible": true,
+      "hardReject": ""
+    },
+    {
+      "id": "S12",
+      "label": true,
+      "baselineSelected": true,
+      "enhancedEligible": false,
+      "hardReject": ""
+    },
+    {
+      "id": "S13",
+      "label": false,
+      "baselineSelected": false,
+      "enhancedEligible": false,
+      "hardReject": ""
+    },
+    {
+      "id": "S14",
+      "label": false,
+      "baselineSelected": false,
+      "enhancedEligible": false,
+      "hardReject": "The headline frames another company as acting against the target."
+    },
+    {
+      "id": "S15",
+      "label": false,
+      "baselineSelected": false,
+      "enhancedEligible": false,
+      "hardReject": "Financial-market coverage is not an operating trigger."
+    },
+    {
+      "id": "S16",
+      "label": false,
+      "baselineSelected": false,
+      "enhancedEligible": false,
+      "hardReject": "Sensitive or inappropriate news is suppressed from outreach."
+    },
+    {
+      "id": "S17",
+      "label": false,
+      "baselineSelected": false,
+      "enhancedEligible": false,
+      "hardReject": "Speculative coverage is excluded from automatic selection."
+    },
+    {
+      "id": "S18",
+      "label": false,
+      "baselineSelected": false,
+      "enhancedEligible": false,
+      "hardReject": "Full article text was unavailable; this result remains a research lead, not an auto-draft trigger."
+    },
+    {
+      "id": "S19",
+      "label": false,
+      "baselineSelected": true,
+      "enhancedEligible": false,
+      "hardReject": ""
+    },
+    {
+      "id": "S20",
+      "label": false,
+      "baselineSelected": true,
+      "enhancedEligible": false,
+      "hardReject": "Publication date is future-dated or conflicts with the article page."
+    },
+    {
+      "id": "S21",
+      "label": false,
+      "baselineSelected": true,
+      "enhancedEligible": false,
+      "hardReject": "Reports disagree about the event; review the conflicting coverage before outreach."
+    },
+    {
+      "id": "S22",
+      "label": false,
+      "baselineSelected": false,
+      "enhancedEligible": false,
+      "hardReject": ""
+    },
+    {
+      "id": "S23",
+      "label": false,
+      "baselineSelected": false,
+      "enhancedEligible": false,
+      "hardReject": ""
+    },
+    {
+      "id": "S24",
+      "label": false,
+      "baselineSelected": true,
+      "enhancedEligible": false,
+      "hardReject": "Sensitive or inappropriate news is suppressed from outreach."
+    },
+    {
+      "id": "S25",
+      "label": false,
+      "baselineSelected": false,
+      "enhancedEligible": true,
+      "hardReject": ""
+    },
+    {
+      "id": "S26",
+      "label": false,
+      "baselineSelected": false,
+      "enhancedEligible": false,
+      "hardReject": ""
+    },
+    {
+      "id": "S27",
+      "label": false,
+      "baselineSelected": false,
+      "enhancedEligible": false,
+      "hardReject": ""
+    },
+    {
+      "id": "S28",
+      "label": true,
+      "baselineSelected": true,
+      "enhancedEligible": true,
+      "hardReject": ""
+    },
+    {
+      "id": "S29",
+      "label": true,
+      "baselineSelected": false,
+      "enhancedEligible": false,
+      "hardReject": ""
+    },
+    {
+      "id": "S30",
+      "label": false,
+      "baselineSelected": false,
+      "enhancedEligible": false,
+      "hardReject": ""
+    },
+    {
+      "id": "S31",
+      "label": false,
+      "baselineSelected": true,
+      "enhancedEligible": false,
+      "hardReject": ""
+    },
+    {
+      "id": "S32",
+      "label": false,
+      "baselineSelected": false,
+      "enhancedEligible": false,
+      "hardReject": "Full article text was unavailable; this result remains a research lead, not an auto-draft trigger."
+    },
+    {
+      "id": "S33",
+      "label": true,
+      "baselineSelected": false,
+      "enhancedEligible": false,
+      "hardReject": ""
+    },
+    {
+      "id": "S34",
+      "label": false,
+      "baselineSelected": false,
+      "enhancedEligible": false,
+      "hardReject": "Speculative coverage is excluded from automatic selection."
+    },
+    {
+      "id": "S35",
+      "label": true,
+      "baselineSelected": true,
+      "enhancedEligible": true,
+      "hardReject": ""
+    },
+    {
+      "id": "S36",
+      "label": false,
+      "baselineSelected": false,
+      "enhancedEligible": false,
+      "hardReject": "Sensitive or inappropriate news is suppressed from outreach."
+    }
+  ],
+  "limitations": [
+    "Synthetic, curated, single-article scenarios; not a production-news benchmark.",
+    "The enhanced metric evaluates deterministic rules and dimension thresholds; optional LLM ranking is not called by this offline run.",
+    "Human draft quality and review-effort metrics require reviewer sessions and are reported from the app's feedback log, not simulated here."
+  ]
+}
