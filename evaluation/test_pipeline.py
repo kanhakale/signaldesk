@@ -96,6 +96,21 @@ class PipelineTests(unittest.TestCase):
         self.assertEqual(config["base"], "http://127.0.0.1:11434/v1")
         self.assertEqual(config["model"], "qwen3:8b")
 
+    def test_vercel_without_cloud_credentials_never_defaults_to_local_ollama(self):
+        with patch.dict(os.environ, {"VERCEL": "1"}, clear=True):
+            config = pipeline.model_config("quality")
+        self.assertEqual(config["provider"], "OpenRouter")
+        self.assertEqual(config["base"], "https://openrouter.ai/api/v1")
+        self.assertEqual(config["model"], "google/gemma-4-26b-a4b-it:free")
+        self.assertEqual(config["key"], "")
+
+    def test_openrouter_key_is_detected_without_provider_override(self):
+        with patch.dict(os.environ, {"OPENROUTER_API_KEY": "or-test-key"}, clear=True):
+            config = pipeline.model_config("quality")
+        self.assertEqual(config["provider"], "OpenRouter")
+        self.assertEqual(config["base"], "https://openrouter.ai/api/v1")
+        self.assertEqual(config["key"], "or-test-key")
+
     def test_ollama_local_route_uses_chat_completions_and_parses_json(self):
         response_body = json.dumps({"choices": [{"message": {"content": json.dumps({"answer": "local"})}}], "usage": {"prompt_tokens": 12, "completion_tokens": 4}}).encode()
         mock_response = unittest.mock.MagicMock()

@@ -89,13 +89,21 @@ def model_config(route: str = "quality") -> dict:
             provider = "responses"
         elif os.environ.get("DEEPSEEK_API_KEY", "").strip():
             provider = "deepseek"
+        elif os.environ.get("OPENROUTER_API_KEY", "").strip():
+            provider = "openrouter"
         elif os.environ.get("OPENAI_API_KEY", "").strip():
             provider = "openai"
         elif os.environ.get("GEMINI_API_KEY", "").strip():
             provider = "gemini"
+        elif os.environ.get("GROQ_API_KEY", "").strip():
+            provider = "groq"
+        elif os.environ.get("ANTHROPIC_API_KEY", "").strip():
+            provider = "anthropic"
         else:
-            # Prefer a local model over a static template when no cloud credentials exist.
-            provider = "ollama"
+            # Ollama is a useful local fallback, but a Vercel function cannot
+            # reach the developer's localhost. Keep the hosted route visibly
+            # unconfigured until a cloud provider key is supplied.
+            provider = "openrouter" if os.environ.get("VERCEL") == "1" else "ollama"
 
     provider_env_key = os.environ.get(key_envs.get(provider, ""), "").strip() if key_envs.get(provider) else ""
     common_key = os.environ.get("SIGNALDESK_API_KEY", "").strip()

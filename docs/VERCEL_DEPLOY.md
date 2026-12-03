@@ -52,7 +52,7 @@ Set these variables for **Preview** while you verify the deployment, then add th
 
 ## 5. Configure drafting and research providers
 
-Add model keys using Vercel environment variables, not source files. To keep quality and economy routing distinct, configure both routes explicitly. For example:
+Add model keys using Vercel environment variables, not source files. To keep quality and economy routing distinct, configure both routes explicitly. Local development defaults to Ollama when no cloud key is present; Vercel never defaults to a localhost Ollama server. Add a remote provider key before expecting model-generated drafts. For example:
 
 ```text
 SIGNALDESK_QUALITY_PROVIDER=deepseek
