@@ -69,11 +69,10 @@ async function saveReview(action){
 }
 async function reviseDraft(instructionOverride=''){
  if(!activeRun)return;const instruction=(instructionOverride||$('#revision-instruction').value).trim();if(!instruction){toast('Describe the change you want.',true);return;}
- const button=$('#revise-draft');button.disabled=true;button.textContent='Revising…';
+ const button=$('#revise-draft'),styleButton=$('#revise-style');button.disabled=true;button.textContent='Revising…';if(styleButton){styleButton.disabled=true;styleButton.textContent='Revising…';}
  try{
-  const save=await fetch('/api/review',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id:activeRun.id,action:'edit',subject:$('#draft-subject').value,body:$('#draft-body').value,reviewDurationSeconds:Math.round((Date.now()-reviewStarted)/1000)})});const saved=await save.json();if(!save.ok)throw new Error(saved.error||'Could not save current edits');
-  const response=await fetch('/api/revise',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id:activeRun.id,instruction,styleRationale:$('#review-style-rationale')?.value||''})});const result=await response.json();if(!response.ok)throw new Error(result.error||'Revision failed');activeRun=result.run;toast('Revision applied. Review it before using.');renderRun(activeRun);loadHistory();loadFeedback();
- }catch(e){toast(e.message,true);if(button.isConnected){button.disabled=false;button.textContent='Apply revision';}}
+  const response=await fetch('/api/revise',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id:activeRun.id,instruction,subject:$('#draft-subject').value,body:$('#draft-body').value,styleRationale:$('#review-style-rationale')?.value||''})});const result=await response.json();if(!response.ok)throw new Error(result.error||'Revision failed');activeRun=result.run;toast('Revision applied. Review it before using.');renderRun(activeRun);loadHistory();loadFeedback();
+ }catch(e){toast(e.message,true);if(button.isConnected){button.disabled=false;button.textContent='Apply revision';}if(styleButton?.isConnected){styleButton.disabled=false;styleButton.textContent='Revise using this style';}}
 }
 async function reviseStyle(){const rationale=$('#review-style-rationale').value.trim();if(!rationale){toast('Add a style rationale first.',true);return;}await reviseDraft('Redraft the email to follow the updated style rationale. Preserve the same intent, facts, and evidence.');}
 async function approveAndOpenGmail(){

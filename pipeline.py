@@ -1563,7 +1563,7 @@ def revise_email(data: dict, draft: dict, evidence: list[dict], instruction: str
     config = model_config((data or {}).get("modelRoute", "quality"))
     if not config["key"]:
         raise RuntimeError("Configure a model API key to request a natural-language revision; manual editing is always available.")
-    source_ids = {x["id"] for x in evidence if x.get("kind") == "public_url" and x.get("text")}
+    source_ids = {x["id"] for x in evidence if x.get("kind") in {"public_url", "public_article"} and x.get("text")}
     user_input_ids = {x["id"] for x in evidence if x.get("kind") == "user_provided_content"}
     style_plan = style_plan or data.get("stylePlan") or build_style_plan(data)
     instructions = "Revise the email according to the user's change request. Follow the supplied style plan and user rationale. Preserve intent and supported facts; style must never weaken factual rules. Never add unsupported facts or convert an inference into a fact. Keep source claims attached to valid evidence IDs. Do not infer age or personal traits. If the request conflicts with evidence or policy, explain briefly in grounding and make the safest useful revision. Return only JSON with subject, body, grounding, claims."

@@ -804,6 +804,17 @@ class Handler(BaseHTTPRequestHandler):
             if not run.get("draft") or not run["draft"].get("body"):
                 self._json(409, {"error": "This run does not have a revisable draft."})
                 return
+            previous_draft = dict(run["draft"])
+            if "subject" in payload:
+                if not isinstance(payload["subject"], str):
+                    raise pipeline.InputError("Draft subject must be text.")
+                previous_draft["subject"] = pipeline.clean_text(payload["subject"], 240)
+            if "body" in payload:
+                if not isinstance(payload["body"], str):
+                    raise pipeline.InputError("Draft body must be text.")
+                previous_draft["body"] = re.sub(r"\n{3,}", "\n\n", re.sub(r"[ \t]+", " ", payload["body"].replace("\r", ""))).strip()[:5000]
+            if not previous_draft.get("body"):
+                raise pipeline.InputError("Draft body cannot be empty before revision.")
             evidence = list(run.get("evidence", []))
             selected = next((x for x in run.get("signals", []) if x.get("selected")), None)
             if selected:
@@ -814,8 +825,8 @@ class Handler(BaseHTTPRequestHandler):
             if rationale is not None:
                 style_plan["rationale"] = pipeline.clean_text(rationale, 700)
                 style_plan["rationaleSource"] = "operator-edited"
-            revised = pipeline.revise_email(data, run["draft"], evidence, instruction, style_plan)
-            run.setdefault("revisionHistory", []).append({"at": utc_now(), "instruction": instruction, "previousDraft": run["draft"], "previousStylePlan": run.get("stylePlan")})
+            revised = pipeline.revise_email(data, previous_draft, evidence, instruction, style_plan)
+            run.setdefault("revisionHistory", []).append({"at": utc_now(), "instruction": instruction, "previousDraft": previous_draft, "previousStylePlan": run.get("stylePlan")})
             run["revisionHistory"] = run["revisionHistory"][-20:]
             run["draft"] = revised
             run["stylePlan"] = style_plan
