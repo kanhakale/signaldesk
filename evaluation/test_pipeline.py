@@ -40,6 +40,23 @@ class PipelineTests(unittest.TestCase):
         self.assertIn(DATA["offer"], draft["body"])
         self.assertTrue(all(c["basis"] != "source" for c in draft["claims"]))
 
+    def test_company_initiative_headline_with_singular_launch_can_qualify(self):
+        data = {**DATA, "person": "Satya Nadella", "role": "Chairman and CEO", "company": "Microsoft",
+                "offer": "SignalDesk helps enterprise teams automate repetitive workflows using AI, with access controls, audit trails, and measurable operating outcomes.", "cues": []}
+        item = article(
+            "Microsoft and organizations across industries launch AI Transparency Initiative to strengthen enterprise trust in AI models and agents",
+            "At Microsoft Ignite, Microsoft Chairman and CEO Satya Nadella announced the AI Transparency Initiative, a collaborative effort to advance transparency, security, and governance across AI models and providers.",
+            publisher="news.microsoft.com", publisherUrl="https://news.microsoft.com",
+            originalUrl="https://news.microsoft.com/source/2026/11/17/microsoft-and-organizations-across-industries-launch-ai-transparency-initiative-to-strengthen-enterprise-trust-in-ai-models-and-agents",
+            resolvedUrl="https://news.microsoft.com/source/2026/11/17/microsoft-and-organizations-across-industries-launch-ai-transparency-initiative-to-strengthen-enterprise-trust-in-ai-models-and-agents",
+            canonicalUrl="https://news.microsoft.com/source/2026/11/17/microsoft-and-organizations-across-industries-launch-ai-transparency-initiative-to-strengthen-enterprise-trust-in-ai-models-and-agents",
+            publishedAt="2026-11-17T00:00:00+00:00", ageDays=20,
+            sourceClass="secondary / unclassified", sourceScore=48,
+        )
+        pipeline.assess_signals([item], data, {"state": "corroborated", "confidence": 82})
+        self.assertTrue(item["businessAction"])
+        self.assertTrue(item["eligible"])
+
     def test_ambiguous_name_requires_clarification(self):
         items = [
             article("Jordan Lee discusses AI operations at Acme Systems", "Jordan Lee, VP of AI Operations at Acme Systems in Seattle, discussed governance."),
